@@ -48,9 +48,6 @@ SMARTS should be installed and configured separately following its official inst
 
 ```bash
 conda activate mapmbrl
-```
-
-```python
 scenarios = ["/path/to/SMARTS/scenarios/test_baseline"]
 ```
 
