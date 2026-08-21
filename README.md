@@ -1,5 +1,4 @@
-# MA-PMBRL
-> 已经公开的团队代码可以查看：https://github.com/ZJUNICE
+We are sharing the codes under the condition that reproducing full or part of codes must cite the paper.
 
 ## Abstract
 
